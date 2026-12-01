@@ -1,0 +1,24 @@
+# Go-Build-Ausgaben
+*.exe
+*.test
+*.out
+/bin/
+/build/
+day_*/day_*
+!day_*/*.go
+
+# Go-Tools
+go.work
+go.work.sum
+coverage.*
+
+# IDEs / Editoren
+.idea/
+.vscode/
+*.swp
+
+# macOS
+.DS_Store
+
+# Umgebungsvariablen (z. B. AoC-Session-Cookie)
+.env

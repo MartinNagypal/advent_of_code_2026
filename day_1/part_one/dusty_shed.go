@@ -13,12 +13,13 @@ type crate struct {
 }
 
 func main() {
-	numbers, err := readInput("./day_1/input_dusty_shed")
+	numbers, err := readInput("./day_1/test_input")
 	if err != nil {
 		panic(err)
 	}
+	code := calcCode(numbers)
 	fmt.Println("Code:")
-	fmt.Println(calcCode(numbers))
+	fmt.Println(code)
 }
 
 func readInput(path string) ([]int, error) {
